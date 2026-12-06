@@ -14,7 +14,7 @@ Building intelligent systems at the intersection of software engineering, artifi
 
 ---
 
-## `01` — About Me
+### About Me
 
 I'm a software engineer and AI/ML researcher focused on designing and developing intelligent software systems.
 
@@ -23,36 +23,7 @@ I'm a software engineer and AI/ML researcher focused on designing and developing
 - Building end-to-end software architectures and machine learning pipelines
 - Interested in reliable AI systems, applied research and intelligent decision support
 
-## `02` — Research & Engineering
-
-| Area | Focus |
-|---|---|
-| Artificial Intelligence | Deep Learning, Neural Networks, ML |
-| Computer Vision | Object Detection, Image Processing, YOLO |
-| Neurotechnology | MRI Analysis, Medical Image Segmentation |
-| Software Engineering | Backend Architecture, Distributed Systems |
-| Data Science | Forecasting, Graph Learning, RAG |
-
-## `03` — Selected Projects
-
-> Replace the repository links below with the actual public repository URLs when the projects are published. Do not link private or unfinished work as if it were public.
-
-### Neurotumor Intelligence
-Intelligent decision support for assessing brain tumor progression using longitudinal MRI data.
-
-`Medical AI` `MRI` `Deep Learning` `Computer Vision`
-
-### Passenger Flow Intelligence
-Video-based passenger flow monitoring, forecasting and intelligent public transport route planning.
-
-`YOLO` `ST-GCN` `LSTM` `Computer Vision`
-
-### GraphRAG Service Assistant
-Knowledge-grounded conversational assistant combining graph-based retrieval, language models and enterprise tools.
-
-`GraphRAG` `LLM` `RAG` `Python`
-
-## `04` — Technology Stack
+### Technology Stack
 
 **Languages**
 
@@ -70,7 +41,7 @@ Knowledge-grounded conversational assistant combining graph-based retrieval, lan
 
 `Docker` `Git` `Linux` `CUDA` `GitHub Actions`
 
-## `05` — GitHub Analytics
+### GitHub Analytics
 
 <div align="center">
 
@@ -78,17 +49,8 @@ Knowledge-grounded conversational assistant combining graph-based retrieval, lan
 
 </div>
 
-## `06` — Current Focus
-
-- Developing intelligent MRI-based decision support systems.
-- Exploring advanced deep learning architectures.
-- Improving reliability of computer vision systems.
-- Researching graph-based retrieval and LLM applications.
-
 ---
 
 <div align="center">
-
-*Research. Engineer. Build. Repeat.*
-
+📫 How to reach me? Write me an email mikabel2004@mail.ru
 </div>
